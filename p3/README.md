@@ -56,6 +56,21 @@ For the cost comparison, use `inference_cost.original_k8` and `inference_cost.gr
 
 ## 4. Finish and submit
 
-On another computer, extract `booking-run/part3-analysis.zip`. Open the extracted folder, add your completed `exercises.py`, run `python3 check_analysis.py`, then run `python3 analyze.py run > analysis.json`. Use `run` in place of `booking-run` in the trajectory commands above.
+Start with `booking-run/part3-analysis.zip`. Extract it on the workstation or your own computer, then replace the starter `exercises.py` with your completed version. Run the checks and generate the analysis from the extracted folder.
 
-Submit one ZIP per group. Include `report.pdf`, `analysis.json`, your completed `exercises.py`, and the supplied analysis scripts and evidence from the exported ZIP. Keep the LoRA adapter and the shared trajectory archive locally.
+```bash
+python3 check_analysis.py
+python3 analyze.py run > analysis.json
+```
+
+Save your answers to the handbook's three report questions as `report.pdf`. Add it to the extracted folder and zip that folder's **contents** so the following items are at the top level.
+
+| Item | Contents |
+| --- | --- |
+| `report.pdf` | Report with evidence for all three questions and each member's contribution |
+| `analysis.json` | Output of the analysis command above |
+| `exercises.py` | Completed TODOs |
+| `analyze.py`, `check_analysis.py`, `inspect_trajectory.py` | Supplied analysis scripts from the export |
+| `run/` | Exported manifest, training rollouts and log, paired evaluation responses and timing records |
+
+Include any additional analysis scripts used in your report. Upload **one `part3-analysis.zip` per group** to the Part III assignment on Blackboard. Exclude model weights, checkpoints, LoRA adapters, and the shared input ZIPs from your submission. Keep the final adapter locally. The paired responses already in `run/original/` belong in your submission.
