@@ -28,3 +28,15 @@ unzip -p reference/original-trajectories.zip original-42/rollouts.jsonl | head -
 ```
 
 Each response row records its benchmark, question ID, draw index, prompt, reference answer, generated text, correctness, token count, and stop reason. See [deployment instructions](../deploy/README.md) for staging the data and the [project README](../README.md) for viewing paired responses from a classroom run.
+
+## Dataset sources
+
+The input bundle selects and reformats question and answer fields from the sources below. The reference archives add the course's generated responses, scores, and timing records. The repository's MIT license applies to the course code. The dataset material follows the terms of its respective source.
+
+| Dataset | Source and revision | License shown on the dataset card |
+| --- | --- | --- |
+| DeepScaleR | [Agentica](https://huggingface.co/datasets/agentica-org/DeepScaleR-Preview-Dataset/tree/b6ae8c60f5c1f2b594e2140b91c49c9ad0949e29) | MIT |
+| MATH-500 | [Hugging Face H4](https://huggingface.co/datasets/HuggingFaceH4/MATH-500/tree/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be), citing the [PRM800K split](https://github.com/openai/prm800k#math-splits) | No separate license listed on the H4 card |
+| AIME 2024 | [Hugging Face H4](https://huggingface.co/datasets/HuggingFaceH4/aime_2024/tree/2fe88a2f1091d5048c0f36abc874fb997b3dd99a) | No license listed on the card |
+| AIME 2025 | [MathArena](https://huggingface.co/datasets/MathArena/aime_2025/tree/c94da77eb22bbd6439e62a323bec18493a421302) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| AIME 2026 | [MathArena](https://huggingface.co/datasets/MathArena/aime_2026/tree/d61f486805306e6e6b5913504c07763a99e1b112) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
